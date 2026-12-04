@@ -2,126 +2,259 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My App Store</title>
-  <meta name="theme-color" content="#111111">
-  <style>
-    * { box-sizing: border-box; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    body {
-      margin: 0;
-      padding: 30px;
-      background: #111;
-      color: white;
-      font-family: Arial, sans-serif;
-    }
+<title>My App Store</title>
 
-    h1 { font-size: 32px; }
+<meta name="theme-color" content="#f5f5f7">
 
-    input {
-      width: 100%;
-      padding: 15px;
-      border: 1px solid #444;
-      border-radius: 12px;
-      background: #222;
-      color: white;
-      font-size: 16px;
-      margin-bottom: 25px;
-    }
+<!-- Apple Smart App Banner: Spotify -->
+<meta name="apple-itunes-app"
+content="app-id=324684580">
 
-    .apps {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
-      gap: 18px;
-    }
+<style>
+* {
+  box-sizing: border-box;
+}
 
-    .app {
-      background: #222;
-      padding: 18px;
-      border-radius: 16px;
-      text-align: center;
-    }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont,
+  "Segoe UI", Arial, sans-serif;
+  background: #f5f5f7;
+  color: #1d1d1f;
+}
 
-    .app img {
-      width: 75px;
-      height: 75px;
-      border-radius: 18px;
-    }
+header {
+  padding: 35px 7% 20px;
+}
 
-    .app h3 { margin-bottom: 5px; }
+header h1 {
+  font-size: 38px;
+  margin-bottom: 5px;
+}
 
-    .app p {
-      color: #aaa;
-      font-size: 13px;
-    }
+header p {
+  color: #777;
+  font-size: 16px;
+}
 
-    .app a {
-      display: inline-block;
-      background: #087cff;
-      color: white;
-      padding: 8px 22px;
-      border-radius: 20px;
-      text-decoration: none;
-      margin-top: 8px;
-    }
-  </style>
+main {
+  padding: 10px 7% 50px;
+}
+
+.search {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  background: #e8e8ed;
+  border-radius: 13px;
+  font-size: 16px;
+  margin-bottom: 30px;
+  outline: none;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+.apps {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.app {
+  background: white;
+  padding: 22px;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px #00000008;
+}
+
+.app-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.app-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.app h3 {
+  margin: 0 0 5px;
+  font-size: 19px;
+}
+
+.app p {
+  color: #888;
+  font-size: 13px;
+  margin: 0;
+}
+
+.app-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 22px;
+}
+
+.category {
+  font-size: 12px;
+  color: #999;
+}
+
+.get {
+  background: #007aff;
+  color: white;
+  text-decoration: none;
+  padding: 8px 23px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.get:hover {
+  background: #0063d1;
+}
+
+footer {
+  text-align: center;
+  color: #999;
+  padding: 25px;
+  font-size: 13px;
+}
+
+@media(max-width: 500px) {
+  header h1 {
+    font-size: 32px;
+  }
+
+  .apps {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <h1>My App Store</h1>
-  <p>Your personal collection of apps.</p>
+<header>
+  <h1>Discover Apps.</h1>
+  <p>Your personal collection of applications.</p>
+</header>
+
+<main>
 
   <input
+    class="search"
     type="search"
     id="search"
     placeholder="Search apps..."
   >
 
+  <h2>Popular Apps</h2>
+
   <div class="apps" id="apps">
 
-    <div class="app">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Spotify_icon.svg">
-      <h3>Spotify</h3>
-      <p>Music streaming</p>
-      <a href="https://apps.apple.com/app/id324684580">GET</a>
+    <!-- SPOTIFY -->
+    <div class="app" data-name="spotify music">
+      <div class="app-top">
+        <img class="app-icon"
+        src="https://cdn.simpleicons.org/spotify/1DB954"
+        alt="Spotify">
+        <div>
+          <h3>Spotify</h3>
+          <p>Music and podcasts</p>
+        </div>
+      </div>
+      <div class="app-bottom">
+        <span class="category">Music</span>
+        <a class="get"
+        href="https://apps.apple.com/app/id324684580">GET</a>
+      </div>
     </div>
 
-    <div class="app">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Roblox_Logo_2022.jpg">
-      <h3>Roblox</h3>
-      <p>Games and experiences</p>
-      <a href="https://apps.apple.com/app/id431946152">GET</a>
+    <!-- ROBLOX -->
+    <div class="app" data-name="roblox games">
+      <div class="app-top">
+        <img class="app-icon"
+        src="https://cdn.simpleicons.org/roblox/000000"
+        alt="Roblox">
+        <div>
+          <h3>Roblox</h3>
+          <p>Games and experiences</p>
+        </div>
+      </div>
+      <div class="app-bottom">
+        <span class="category">Games</span>
+        <a class="get"
+        href="https://apps.apple.com/app/id431946152">GET</a>
+      </div>
     </div>
 
-    <div class="app">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/YouTube_social_white_squircle_%282017%29.svg">
-      <h3>YouTube</h3>
-      <p>Videos and entertainment</p>
-      <a href="https://apps.apple.com/app/id544007664">GET</a>
+    <!-- YOUTUBE -->
+    <div class="app" data-name="youtube videos">
+      <div class="app-top">
+        <img class="app-icon"
+        src="https://cdn.simpleicons.org/youtube/FF0000"
+        alt="YouTube">
+        <div>
+          <h3>YouTube</h3>
+          <p>Videos and entertainment</p>
+        </div>
+      </div>
+      <div class="app-bottom">
+        <span class="category">Entertainment</span>
+        <a class="get"
+        href="https://apps.apple.com/app/id544007664">GET</a>
+      </div>
     </div>
 
-    <div class="app">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Discord_logo.svg">
-      <h3>Discord</h3>
-      <p>Chat and communities</p>
-      <a href="https://apps.apple.com/app/id985746746">GET</a>
+    <!-- DISCORD -->
+    <div class="app" data-name="discord chat">
+      <div class="app-top">
+        <img class="app-icon"
+        src="https://cdn.simpleicons.org/discord/5865F2"
+        alt="Discord">
+        <div>
+          <h3>Discord</h3>
+          <p>Chat and communities</p>
+        </div>
+      </div>
+      <div class="app-bottom">
+        <span class="category">Social</span>
+        <a class="get"
+        href="https://apps.apple.com/app/id985746746">GET</a>
+      </div>
     </div>
 
   </div>
+</main>
 
-  <script>
-    const search = document.getElementById("search");
-    const apps = document.querySelectorAll(".app");
+<footer>
+  My App Store · Personal App Collection
+</footer>
 
-    search.addEventListener("input", () => {
-      apps.forEach(app => {
-        app.style.display = app.innerText.toLowerCase()
-          .includes(search.value.toLowerCase()) ? "" : "none";
-      });
-    });
-  </script>
+<script>
+const search = document.getElementById("search");
+const apps = document.querySelectorAll(".app");
+
+search.addEventListener("input", () => {
+  const value = search.value.toLowerCase();
+
+  apps.forEach(app => {
+    app.style.display =
+      app.dataset.name.includes(value) ? "" : "none";
+  });
+});
+</script>
 
 </body>
 </html>
