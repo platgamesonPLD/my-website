@@ -4,123 +4,57 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f5f7">
 <title>My App Store</title>
+<meta name="theme-color" content="#f5f5f7">
+
+<!-- Pokémon GO Apple Smart App Banner -->
+<meta name="apple-itunes-app" content="app-id=1094591345">
 
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
   background: #f5f5f7;
   color: #1d1d1f;
-  font-family: -apple-system, BlinkMacSystemFont,
-    "Segoe UI", Arial, sans-serif;
 }
 
-header {
-  padding: 38px 6% 22px;
-}
-
-.brand {
-  color: #007aff;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 1px;
-}
+header { padding: 35px 7% 20px; }
 
 header h1 {
-  font-size: clamp(34px, 6vw, 48px);
-  margin: 12px 0 5px;
-  letter-spacing: -1.5px;
+  font-size: 38px;
+  margin-bottom: 5px;
 }
 
-header p {
-  color: #777;
-  margin-top: 8px;
-}
+header p { color: #777; }
 
-main {
-  padding: 10px 6% 60px;
-  max-width: 1500px;
-  margin: auto;
-}
+main { padding: 10px 7% 50px; }
 
 .search {
   width: 100%;
-  padding: 17px 20px;
-  border: 1px solid #e1e1e6;
-  border-radius: 15px;
-  background: white;
-  font-size: 16px;
-  outline: none;
-  margin: 15px 0 25px;
-}
-
-.search:focus {
-  border-color: #007aff;
-}
-
-.categories {
-  display: flex;
-  gap: 9px;
-  overflow-x: auto;
-  padding: 5px 0 20px;
-}
-
-.category-button {
+  padding: 16px;
   border: none;
-  background: #e5e5ea;
-  color: #333;
-  padding: 10px 17px;
-  border-radius: 25px;
-  white-space: nowrap;
-  font-size: 14px;
-  cursor: pointer;
+  background: #e8e8ed;
+  border-radius: 13px;
+  font-size: 16px;
+  margin-bottom: 30px;
+  outline: none;
 }
 
-.category-button.active {
-  background: #007aff;
-  color: white;
-}
-
-.section-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin: 15px 0 20px;
-}
-
-.section-heading h2 {
-  font-size: 25px;
-  margin: 0;
-}
-
-#result-count {
-  color: #888;
-  font-size: 13px;
-}
+h2 { font-size: 24px; }
 
 .apps {
   display: grid;
-  grid-template-columns:
-    repeat(auto-fill, minmax(245px, 1fr));
-  gap: 17px;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
 }
 
 .app {
   background: white;
-  border: 1px solid #eeeeef;
+  padding: 22px;
   border-radius: 20px;
-  padding: 20px;
-  transition: transform .2s, box-shadow .2s;
-}
-
-.app:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 7px 22px #0000000d;
+  box-shadow: 0 2px 10px #00000008;
 }
 
 .app-top {
@@ -132,36 +66,26 @@ main {
 .app-icon {
   width: 65px;
   height: 65px;
-  min-width: 65px;
-  border-radius: 17px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 35px;
+  border-radius: 16px;
+  object-fit: cover;
 }
 
-.app h3 {
-  font-size: 17px;
-  margin: 0 0 5px;
-}
+.app h3 { margin: 0 0 5px; font-size: 19px; }
 
-.app-description {
+.app p {
   color: #888;
-  font-size: 12px;
-  line-height: 1.4;
+  font-size: 13px;
+  margin: 0;
 }
 
 .app-bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 20px;
+  margin-top: 22px;
 }
 
-.app-category {
-  color: #999;
-  font-size: 12px;
-}
+.category { font-size: 12px; color: #999; }
 
 .get {
   background: #007aff;
@@ -169,40 +93,22 @@ main {
   text-decoration: none;
   padding: 8px 23px;
   border-radius: 25px;
-  font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
+  font-size: 14px;
 }
 
-.get:hover {
-  background: #0063d1;
-}
-
-.empty {
-  display: none;
-  text-align: center;
-  padding: 55px 15px;
-  color: #888;
-}
+.get:hover { background: #0063d1; }
 
 footer {
   text-align: center;
   color: #999;
-  padding: 30px;
+  padding: 25px;
   font-size: 13px;
 }
 
-@media(max-width: 600px) {
-  header {
-    padding: 28px 5% 15px;
-  }
-
-  main {
-    padding: 10px 5% 45px;
-  }
-
-  .apps {
-    grid-template-columns: 1fr;
-  }
+@media(max-width: 500px) {
+  header h1 { font-size: 32px; }
+  .apps { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -210,227 +116,109 @@ footer {
 <body>
 
 <header>
-  <div class="brand">MY STORE</div>
   <h1>Discover Apps.</h1>
-  <p>Your personal collection of iPad applications.</p>
+  <p>Your personal collection of applications.</p>
 </header>
 
 <main>
+  <input class="search" type="search" id="search"
+  placeholder="Search apps...">
 
-  <input
-    class="search"
-    type="search"
-    id="search"
-    placeholder="Search apps..."
-    aria-label="Search apps"
-  >
+  <h2>Popular Apps</h2>
 
-  <div class="categories" id="categories"></div>
+  <div class="apps" id="apps">
 
-  <div class="section-heading">
-    <h2 id="section-title">Popular Apps</h2>
-    <span id="result-count">50 apps</span>
+    <!-- POKEMON GO -->
+    <div class="app" data-name="pokemon go games">
+      <div class="app-top">
+        <img class="app-icon"
+        src="https://cdn.simpleicons.org/pokemon/FFCB05"
+        alt="Pokemon GO">
+        <div>
+          <h3>Pokémon GO</h3>
+          <p>Explore and catch Pokémon</p>
+        </div>
+      </div>
+      <div class="app-bottom">
+        <span class="category">Games</span>
+        <a class="get"
+        href="https://apps.apple.com/sg/app/pok%C3%A9mon-go/id1094591345">GET</a>
+      </div>
+    </div>
+
+    <!-- ROBLOX -->
+    <div class="app" data-name="roblox games">
+      <div class="app-top">
+        <img class="app-icon"
+        src="https://cdn.simpleicons.org/roblox/000000"
+        alt="Roblox">
+        <div>
+          <h3>Roblox</h3>
+          <p>Games and experiences</p>
+        </div>
+      </div>
+      <div class="app-bottom">
+        <span class="category">Games</span>
+        <a class="get"
+        href="https://apps.apple.com/app/id431946152">GET</a>
+      </div>
+    </div>
+
+    <!-- YOUTUBE -->
+    <div class="app" data-name="youtube videos">
+      <div class="app-top">
+        <img class="app-icon"
+        src="https://cdn.simpleicons.org/youtube/FF0000"
+        alt="YouTube">
+        <div>
+          <h3>YouTube</h3>
+          <p>Videos and entertainment</p>
+        </div>
+      </div>
+      <div class="app-bottom">
+        <span class="category">Entertainment</span>
+        <a class="get"
+        href="https://apps.apple.com/app/id544007664">GET</a>
+      </div>
+    </div>
+
+    <!-- DISCORD -->
+    <div class="app" data-name="discord chat">
+      <div class="app-top">
+        <img class="app-icon"
+        src="https://cdn.simpleicons.org/discord/5865F2"
+        alt="Discord">
+        <div>
+          <h3>Discord</h3>
+          <p>Chat and communities</p>
+        </div>
+      </div>
+      <div class="app-bottom">
+        <span class="category">Social</span>
+        <a class="get"
+        href="https://apps.apple.com/app/id985746746">GET</a>
+      </div>
+    </div>
+
   </div>
-
-  <div class="apps" id="apps"></div>
-
-  <div class="empty" id="empty">
-    <h2>No apps found</h2>
-    <p>Try another search or category.</p>
-  </div>
-
 </main>
 
 <footer>
-  My App Store · Personal iPad App Collection
+  My App Store · Personal App Collection
 </footer>
 
 <script>
-
-const appList = [
-
-  // GAMES
-  {name:"Roblox",icon:"🎮",color:"#eeeeee",category:"Games",desc:"Games and experiences"},
-  {name:"Minecraft",icon:"⛏️",color:"#d8f0d2",category:"Games",desc:"Build and explore worlds"},
-  {name:"Pokémon GO",icon:"⚡",color:"#e9f4ff",category:"Games",desc:"Explore and catch Pokémon"},
-  {name:"Clash of Clans",icon:"⚔️",color:"#fff0d9",category:"Games",desc:"Build your village and battle"},
-  {name:"Clash Royale",icon:"👑",color:"#e6edff",category:"Games",desc:"Real-time strategy battles"},
-  {name:"Brawl Stars",icon:"⭐",color:"#fff2c7",category:"Games",desc:"Fast multiplayer battles"},
-  {name:"Subway Surfers",icon:"🚇",color:"#dff4ff",category:"Games",desc:"Endless running adventure"},
-  {name:"Among Us",icon:"👨‍🚀",color:"#ffe2e2",category:"Games",desc:"Find the impostor"},
-  {name:"Stardew Valley",icon:"🌾",color:"#e2f5d9",category:"Games",desc:"Farming and countryside life"},
-  {name:"Geometry Dash",icon:"🔷",color:"#eee1ff",category:"Games",desc:"Rhythm-based platform game"},
-  {name:"Terraria",icon:"🌳",color:"#dcf5df",category:"Games",desc:"Explore and build"},
-  {name:"Genshin Impact",icon:"🌌",color:"#e5efff",category:"Games",desc:"Open-world adventure"},
-  {name:"Honkai: Star Rail",icon:"🚄",color:"#eee5ff",category:"Games",desc:"Space fantasy adventure"},
-  {name:"PUBG MOBILE",icon:"🪖",color:"#f4e8d9",category:"Games",desc:"Battle royale game"},
-  {name:"Call of Duty: Mobile",icon:"🎯",color:"#e5e5e5",category:"Games",desc:"Multiplayer action game"},
-  {name:"Asphalt Legends",icon:"🏎️",color:"#e0eaff",category:"Games",desc:"Arcade racing"},
-  {name:"Plants vs. Zombies 2",icon:"🌻",color:"#e4f5d8",category:"Games",desc:"Tower defence adventure"},
-  {name:"Toca Boca World",icon:"🌈",color:"#ffe5f1",category:"Games",desc:"Creative play world"},
-  {name:"MONOPOLY GO!",icon:"🎲",color:"#e2f4e8",category:"Games",desc:"Digital board game"},
-  {name:"Sky: Children of the Light",icon:"🕊️",color:"#e3edff",category:"Games",desc:"Social adventure game"},
-
-  // ENTERTAINMENT
-  {name:"YouTube",icon:"▶️",color:"#ffe2e2",category:"Entertainment",desc:"Videos and entertainment"},
-  {name:"Netflix",icon:"🎬",color:"#ffe1e1",category:"Entertainment",desc:"Movies and television"},
-  {name:"Disney+",icon:"✨",color:"#e2e5ff",category:"Entertainment",desc:"Disney movies and shows"},
-  {name:"Prime Video",icon:"📺",color:"#e0f3ff",category:"Entertainment",desc:"Movies and streaming"},
-  {name:"Twitch",icon:"🟣",color:"#eee3ff",category:"Entertainment",desc:"Live streaming and gaming"},
-
-  // SOCIAL
-  {name:"TikTok",icon:"🎵",color:"#e8e8e8",category:"Social",desc:"Short videos"},
-  {name:"Instagram",icon:"📸",color:"#ffe5ed",category:"Social",desc:"Photos and videos"},
-  {name:"Snapchat",icon:"👻",color:"#fff8c9",category:"Social",desc:"Messages and stories"},
-  {name:"Discord",icon:"💬",color:"#e5e8ff",category:"Social",desc:"Chat and communities"},
-  {name:"WhatsApp",icon:"📱",color:"#dcf7e4",category:"Social",desc:"Messaging and calls"},
-  {name:"Telegram",icon:"✈️",color:"#dff2ff",category:"Social",desc:"Messaging and channels"},
-  {name:"Facebook",icon:"f",color:"#e4edff",category:"Social",desc:"Connect with people"},
-
-  // MUSIC
-  {name:"Spotify",icon:"🎧",color:"#dff7e6",category:"Music",desc:"Music and podcasts"},
-  {name:"Apple Music",icon:"🎼",color:"#ffe1e8",category:"Music",desc:"Music streaming"},
-  {name:"SoundCloud",icon:"☁️",color:"#ffeadb",category:"Music",desc:"Discover new music"},
-  {name:"Shazam",icon:"🎶",color:"#e4e9ff",category:"Music",desc:"Identify songs"},
-
-  // CREATIVITY
-  {name:"Canva",icon:"🎨",color:"#e4e5ff",category:"Creativity",desc:"Design and create"},
-  {name:"Procreate",icon:"🖌️",color:"#e8e8e8",category:"Creativity",desc:"Digital painting"},
-  {name:"ibis Paint X",icon:"🖍️",color:"#ffe8e8",category:"Creativity",desc:"Digital drawing"},
-  {name:"CapCut",icon:"✂️",color:"#e8e8e8",category:"Creativity",desc:"Video editing"},
-  {name:"GarageBand",icon:"🎹",color:"#e5eaff",category:"Creativity",desc:"Create music"},
-  {name:"iMovie",icon:"🎞️",color:"#e2f4ff",category:"Creativity",desc:"Video editing"},
-
-  // PRODUCTIVITY
-  {name:"Microsoft Word",icon:"📘",color:"#dceaff",category:"Productivity",desc:"Documents and writing"},
-  {name:"Microsoft Excel",icon:"📊",color:"#dcf5e4",category:"Productivity",desc:"Spreadsheets"},
-  {name:"Microsoft PowerPoint",icon:"📙",color:"#ffeadc",category:"Productivity",desc:"Presentations"},
-  {name:"Goodnotes",icon:"📝",color:"#e5f0ff",category:"Productivity",desc:"Digital notes"},
-  {name:"Notability",icon:"✏️",color:"#eee4ff",category:"Productivity",desc:"Notes and annotation"},
-  {name:"Google Drive",icon:"📁",color:"#e4efff",category:"Productivity",desc:"Cloud file storage"},
-  {name:"Google Docs",icon:"📄",color:"#e2efff",category:"Productivity",desc:"Online documents"},
-
-  // EDUCATION
-  {name:"Duolingo",icon:"🦉",color:"#e2f6df",category:"Education",desc:"Learn new languages"}
-
-];
-
-const appsContainer = document.getElementById("apps");
 const search = document.getElementById("search");
-const categories = document.getElementById("categories");
-const empty = document.getElementById("empty");
-const count = document.getElementById("result-count");
-const sectionTitle = document.getElementById("section-title");
+const apps = document.querySelectorAll(".app");
 
-let activeCategory = "All";
+search.addEventListener("input", () => {
+  const value = search.value.toLowerCase();
 
-const categoryList = [
-  "All",
-  ...new Set(appList.map(app => app.category))
-];
-
-categoryList.forEach(category => {
-  const button = document.createElement("button");
-
-  button.className =
-    "category-button" +
-    (category === "All" ? " active" : "");
-
-  button.textContent = category;
-
-  button.addEventListener("click", () => {
-    activeCategory = category;
-
-    document.querySelectorAll(".category-button")
-      .forEach(btn => btn.classList.remove("active"));
-
-    button.classList.add("active");
-
-    sectionTitle.textContent =
-      category === "All" ? "Popular Apps" : category;
-
-    renderApps();
+  apps.forEach(app => {
+    app.style.display =
+      app.dataset.name.includes(value) ? "" : "none";
   });
-
-  categories.appendChild(button);
 });
-
-function renderApps() {
-
-  const query = search.value.toLowerCase();
-
-  const filtered = appList.filter(app => {
-
-    const matchesSearch =
-      app.name.toLowerCase().includes(query) ||
-      app.desc.toLowerCase().includes(query) ||
-      app.category.toLowerCase().includes(query);
-
-    const matchesCategory =
-      activeCategory === "All" ||
-      app.category === activeCategory;
-
-    return matchesSearch && matchesCategory;
-  });
-
-  appsContainer.innerHTML = "";
-
-  filtered.forEach(app => {
-
-    const card = document.createElement("article");
-    card.className = "app";
-
-    const icon = document.createElement("div");
-    icon.className = "app-icon";
-    icon.style.background = app.color;
-    icon.textContent = app.icon;
-
-    const top = document.createElement("div");
-    top.className = "app-top";
-
-    const details = document.createElement("div");
-
-    const name = document.createElement("h3");
-    name.textContent = app.name;
-
-    const description = document.createElement("div");
-    description.className = "app-description";
-    description.textContent = app.desc;
-
-    details.append(name, description);
-    top.append(icon, details);
-
-    const bottom = document.createElement("div");
-    bottom.className = "app-bottom";
-
-    const category = document.createElement("span");
-    category.className = "app-category";
-    category.textContent = app.category;
-
-    const link = document.createElement("a");
-    link.className = "get";
-    link.textContent = "GET";
-
-    link.href =
-      "https://apps.apple.com/sg/search?term=" +
-      encodeURIComponent(app.name);
-
-    bottom.append(category, link);
-    card.append(top, bottom);
-
-    appsContainer.appendChild(card);
-  });
-
-  count.textContent = filtered.length + " apps";
-
-  empty.style.display =
-    filtered.length === 0 ? "block" : "none";
-}
-
-search.addEventListener("input", renderApps);
-
-renderApps();
-
 </script>
 
 </body>
