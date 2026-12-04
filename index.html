@@ -4,45 +4,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
 <title>My App Store</title>
-
 <meta name="theme-color" content="#f5f5f7">
 
-<!-- Apple Smart App Banner: Spotify -->
-<meta name="apple-itunes-app"
-content="app-id=324684580">
+<!-- Pokémon GO Apple Smart App Banner -->
+<meta name="apple-itunes-app" content="app-id=1094591345">
 
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont,
-  "Segoe UI", Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
   background: #f5f5f7;
   color: #1d1d1f;
 }
 
-header {
-  padding: 35px 7% 20px;
-}
+header { padding: 35px 7% 20px; }
 
 header h1 {
   font-size: 38px;
   margin-bottom: 5px;
 }
 
-header p {
-  color: #777;
-  font-size: 16px;
-}
+header p { color: #777; }
 
-main {
-  padding: 10px 7% 50px;
-}
+main { padding: 10px 7% 50px; }
 
 .search {
   width: 100%;
@@ -55,15 +42,11 @@ main {
   outline: none;
 }
 
-h2 {
-  font-size: 24px;
-  margin-bottom: 18px;
-}
+h2 { font-size: 24px; }
 
 .apps {
   display: grid;
-  grid-template-columns:
-  repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 18px;
 }
 
@@ -87,10 +70,7 @@ h2 {
   object-fit: cover;
 }
 
-.app h3 {
-  margin: 0 0 5px;
-  font-size: 19px;
-}
+.app h3 { margin: 0 0 5px; font-size: 19px; }
 
 .app p {
   color: #888;
@@ -105,10 +85,7 @@ h2 {
   margin-top: 22px;
 }
 
-.category {
-  font-size: 12px;
-  color: #999;
-}
+.category { font-size: 12px; color: #999; }
 
 .get {
   background: #007aff;
@@ -120,9 +97,7 @@ h2 {
   font-size: 14px;
 }
 
-.get:hover {
-  background: #0063d1;
-}
+.get:hover { background: #0063d1; }
 
 footer {
   text-align: center;
@@ -132,13 +107,8 @@ footer {
 }
 
 @media(max-width: 500px) {
-  header h1 {
-    font-size: 32px;
-  }
-
-  .apps {
-    grid-template-columns: 1fr;
-  }
+  header h1 { font-size: 32px; }
+  .apps { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -151,33 +121,28 @@ footer {
 </header>
 
 <main>
-
-  <input
-    class="search"
-    type="search"
-    id="search"
-    placeholder="Search apps..."
-  >
+  <input class="search" type="search" id="search"
+  placeholder="Search apps...">
 
   <h2>Popular Apps</h2>
 
   <div class="apps" id="apps">
 
-    <!-- SPOTIFY -->
-    <div class="app" data-name="spotify music">
+    <!-- POKEMON GO -->
+    <div class="app" data-name="pokemon go games">
       <div class="app-top">
         <img class="app-icon"
-        src="https://cdn.simpleicons.org/spotify/1DB954"
-        alt="Spotify">
+        src="https://cdn.simpleicons.org/pokemon/FFCB05"
+        alt="Pokemon GO">
         <div>
-          <h3>Spotify</h3>
-          <p>Music and podcasts</p>
+          <h3>Pokémon GO</h3>
+          <p>Explore and catch Pokémon</p>
         </div>
       </div>
       <div class="app-bottom">
-        <span class="category">Music</span>
+        <span class="category">Games</span>
         <a class="get"
-        href="https://apps.apple.com/app/id324684580">GET</a>
+        href="https://apps.apple.com/sg/app/pok%C3%A9mon-go/id1094591345">GET</a>
       </div>
     </div>
 
